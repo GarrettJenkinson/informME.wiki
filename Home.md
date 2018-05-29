@@ -1,3 +1,13 @@
+-----------------------------------------------------------------
+
+# informME
+
+## An information-theoretic pipeline for methylation analysis of WGBS data
+
+### LATEST RELEASE: v0.3.1
+-----------------------------------------------------------------
+
+
 For now, the main readme is the best documentation of informME. However, we plan to fill in examples and further documentation in this wiki. Community contributions to the code or documentation are warmly welcomed.
 
 [1] Jenkinson, G., Pujadas, E., Goutsias, J., and Feinberg, A.P. (2017), Potential energy landscapes indentify the information-theoretic nature of the epigenome, Nature Genetics, 49: 719-729.
