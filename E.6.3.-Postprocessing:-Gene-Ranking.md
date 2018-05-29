@@ -2,11 +2,11 @@ The user can use a provided utility to rank all Human genes in the Bioconductor 
 
 usage (when replicate reference data is available):
 
-`setwd("path/to/informME/src/R_src/")`
-`source("jsGrank.R")`
-`rankGenes(refVrefFiles,testVrefFiles,inFolder,outFolder,tName,rName)`
+    setwd("path/to/informME/src/R_src/")
+    source("jsGrank.R")
+    rankGenes(refVrefFiles,testVrefFiles,inFolder,outFolder,tName,rName)
 
-where
+where 
 
 * refVrefFiles is a vector of BIGWIG files that contain the JSD values of a test/reference comparison
 
@@ -22,17 +22,18 @@ where
 
 In this case, the function generates the file gRank-JSD-tName-VS-rName.xlsx.
 
-usage (when no replicate reference data is available):
+usage (when no replicate reference data is available):  
 
-`setwd("path/to/informME/src/R_src/")`
-`source("jsGrank.R")`
-`rankGenes(c(),testVrefFiles,inFolder,outFolder,tName,rName)`
+    setwd("path/to/informME/src/R_src/")
+    source("jsGrank.R")
+    rankGenes(c(),testVrefFiles,inFolder,outFolder,tName,rName)
 
-where
+where 
 
 * testVrefFiles is a vector of BIGWIG files that contain the JSD values of available test/reference comparisons
 
-* inFolder is the directory that contains the JSD files outFolder is the directory used to write the result in an .xlsx file
+* inFolder is the directory that contains the JSD files
+outFolder is the directory used to write the result in an .xlsx file
 
 * tName is a string providing a name for the test phenotype
 
@@ -40,6 +41,6 @@ where
 
 In this case, the function generates the file gRankRRD-JSD-tName-VS-rName.xlsx.
 
-NOTE 1: More information about this utility can be found in informME/src/R_src/postprocess/README.txt
+NOTE 1: More information about this utility can be found in informME/src/R\_src/postprocess/README.txt
 
 NOTE 2: For this utility, the following tools must be installed in R: GenomicFeatures, GenomicRanges, Homo.sapiens, rtracklayer, TxDb.Hsapiens.UCSC.hg19.knownGene, XLConnect
