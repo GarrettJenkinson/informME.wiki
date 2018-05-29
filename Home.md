@@ -7,8 +7,11 @@
 ### LATEST RELEASE: v0.3.1
 -----------------------------------------------------------------
 
+The main readme file and the bash help files for all executables in /bin are the primary
+documentation for informME. This wiki is aimed at being a gentle introduction to the software
+with example usage, but may not be as thorough as the help files. 
 
-For now, the main readme is the best documentation of informME. However, we plan to fill in examples and further documentation in this wiki. Community contributions to the code or documentation are warmly welcomed.
+Community contributions to the code or documentation are warmly welcomed.
 
 [1] Jenkinson, G., Pujadas, E., Goutsias, J., and Feinberg, A.P. (2017), Potential energy landscapes indentify the information-theoretic nature of the epigenome, Nature Genetics, 49: 719-729.
 
