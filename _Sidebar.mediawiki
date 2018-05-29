@@ -9,10 +9,10 @@
       <strong><a class="wiki-page-link" href="/GarrettJenkinson/informME/wiki/Dependencies">Dependencies</a></strong>
     </li>
     <li>
-      <strong><a class="wiki-page-link" href="/GarrettJenkinson/informME/wiki/Directory-Structure">Directory Structure</a></strong>
+      <strong><a class="wiki-page-link" href="/GarrettJenkinson/informME/wiki/Installing-InformME">Installing InformME</a></strong>
     </li>
     <li>
-      <strong><a class="wiki-page-link" href="/GarrettJenkinson/informME/wiki/Installing-InformME">Installing InformME</a></strong>
+      <strong><a class="wiki-page-link" href="/GarrettJenkinson/informME/wiki/Directory-Structure">Directory Structure</a></strong>
     </li>
     <li>
      <strong>Usage</strong>
