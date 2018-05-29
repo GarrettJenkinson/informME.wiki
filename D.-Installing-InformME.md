@@ -11,7 +11,7 @@ Note 1: the following environment variables will optionally be defined in a conf
 * INTERDIR: directory where all intermediate files will be stored
 
 * FINALDIR: directory where the output BED files will be stored
-
+ 
 * MATLICENSE: path to MATLAB license
 
 Note 2: The previous environment variables can be overwritten through optional arguments when running any part of informME. If these variables are not defined, then the user must pass the corresponding paths as optional arguments.
