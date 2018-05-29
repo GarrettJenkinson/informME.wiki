@@ -15,19 +15,23 @@
       <strong><a class="wiki-page-link" href="/GarrettJenkinson/informME/wiki/Software-Overview">Software Overview</a></strong>
     </li>
     <li>
-      <strong><a class="wiki-page-link" href="/GarrettJenkinson/informME/wiki/Usage:-Reference-Genome-Analysis">Usage: Reference Genome Analysis</a></strong>
+     <strong>Usage</strong>
+    </li>
+    <ul>
+    <li>
+      <strong><a class="wiki-page-link" href="/GarrettJenkinson/informME/wiki/Usage:-Reference-Genome-Analysis">Reference Genome Analysis</a></strong>
     </li>
     <li>
-      <strong><a class="wiki-page-link" href="/GarrettJenkinson/informME/wiki/Usage:-Methylation-Data-Matrix-Generation">Usage: Methylation Data Matrix Generation</a></strong>
+      <strong><a class="wiki-page-link" href="/GarrettJenkinson/informME/wiki/Usage:-Methylation-Data-Matrix-Generation">Methylation Data Matrix Generation</a></strong>
     </li>
     <li>
-      <strong><a class="wiki-page-link" href="/GarrettJenkinson/informME/wiki/Usage:-Model-Estimation-&amp;-Analysis">Usage: Model Estimation &amp; Analysis</a></strong>
+      <strong><a class="wiki-page-link" href="/GarrettJenkinson/informME/wiki/Usage:-Model-Estimation-&amp;-Analysis">Model Estimation &amp; Analysis</a></strong>
     </li>
     <li>
-      <strong><a class="wiki-page-link" href="/GarrettJenkinson/informME/wiki/Usage:-Generate-BEDGRAPH-Files-for-Single-Analysis">Usage: Generate BEDGRAPH Files for Single Analysis</a></strong>
+      <strong><a class="wiki-page-link" href="/GarrettJenkinson/informME/wiki/Usage:-Generate-BEDGRAPH-Files-for-Single-Analysis">Generate BEDGRAPH Files for Single Analysis</a></strong>
     </li>
     <li>
-      <strong><a class="wiki-page-link" href="/GarrettJenkinson/informME/wiki/Usage:-Generate-BEDGRAPH-Files-for-Differential-Analysis">Usage: Generate BEDGRAPH Files for Differential Analysis</a></strong>
+      <strong><a class="wiki-page-link" href="/GarrettJenkinson/informME/wiki/Usage:-Generate-BEDGRAPH-Files-for-Differential-Analysis">Generate BEDGRAPH Files for Differential Analysis</a></strong>
     </li>
     <li>
       <strong><a class="wiki-page-link" href="/GarrettJenkinson/informME/wiki/Postprocessing:-BEDGRAPH-to-BW-Conversion">Postprocessing: BEDGRAPH to BW Conversion</a></strong>
@@ -38,6 +42,7 @@
     <li>
       <strong><a class="wiki-page-link" href="/GarrettJenkinson/informME/wiki/Postprocessing:-Gene-Ranking">Postprocessing: Gene Ranking</a></strong>
     </li>
+    </ul>
     <li>
       <strong><a class="wiki-page-link" href="/GarrettJenkinson/informME/wiki/Version-History">Version History</a></strong>
     </li>
