@@ -8,6 +8,38 @@ where
 
 * "asy" is the assembly of the reference genome used to generate the BED files (for example, "asy" must be set to "hg19" when the Human assembly hg19 is used)
 
-NOTE 1: Type bed2bw.sh to get more information about this utility
+NOTE 1: For this utility, the following tools must be installed in $PATH: bedtools, bedClip, bedGraphToBigWig, and fetchChromSizes
 
-NOTE 2: For this utility, the following tools must be installed in $PATH: bedtools, bedClip, bedGraphToBigWig, and fetchChromSizes
+NOTE 2: Here is the full help file for `bed2bw.sh`:
+
+
+```txt
+Description:
+    Convert all BED files in input directory into bigWig files.
+
+Usage:
+    bed2bw.sh  [options]  -- BED_DIR GENOME
+
+Options:
+    -h|--help           Help.
+    -d|--outdir         Output directory. Default: $PWD.
+
+Examples:
+    bed2bw.sh -d out -- input_bed_files/ hg19
+
+Output:
+    A .bw file for each BED file.
+
+Dependancies:
+    fetchChromSizes
+    bedtools
+    bedClip
+    bedGraphToBigWig
+
+Upstream:
+    singleMethAnalysisToBed.sh or makeBedsForDiffMethAnalysis.sh.
+
+Authors:
+    Garrett Jenkinson <jenkinson@jhu.edu>
+    Jordi Abante <jabante1@jhu.edu>
+```
