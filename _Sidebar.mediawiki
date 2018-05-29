@@ -3,6 +3,9 @@
       <strong><a class="wiki-page-link" href="/GarrettJenkinson/informME/wiki">Home</a></strong>
     </li>
     <li>
+      <strong><a class="wiki-page-link" href="/GarrettJenkinson/informME/wiki/Software-Overview">Software Overview</a></strong>
+    </li>
+    <li>
       <strong><a class="wiki-page-link" href="/GarrettJenkinson/informME/wiki/Dependencies">Dependencies</a></strong>
     </li>
     <li>
@@ -10,9 +13,6 @@
     </li>
     <li>
       <strong><a class="wiki-page-link" href="/GarrettJenkinson/informME/wiki/Installing-InformME">Installing InformME</a></strong>
-    </li>
-    <li>
-      <strong><a class="wiki-page-link" href="/GarrettJenkinson/informME/wiki/Software-Overview">Software Overview</a></strong>
     </li>
     <li>
      <strong>Usage</strong>
