@@ -1,3 +1,5 @@
+Command:
+
 `fastaToCpg.sh [OPTIONS] -- FASTA_FILE`
 
 This step analyzes the reference genome FASTA_FILE (in FASTA format) and produces a MATLAB MAT file CpGlocationChr#.mat for each chromosome, which is stored by default in REFGENEDIR, and contains the following information:
