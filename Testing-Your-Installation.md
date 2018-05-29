@@ -1,0 +1,1 @@
+InformME is distributed with a small "toy model" intended for testing and debugging your local installation. 
