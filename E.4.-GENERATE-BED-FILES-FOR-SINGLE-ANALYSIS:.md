@@ -1,4 +1,6 @@
-`    singleMethAnalysisToBed.sh [OPTIONS] -- PHENO`
+Command:
+
+`singleMethAnalysisToBed.sh [OPTIONS] -- PHENO`
 
 This function makes BED files from the methylation analysis results obtained after running informME_run.sh for a given phenotype PHENO. By default, the input file (analysis file) is expected to be located in INTERDIR/chr#/PHENO_analysis.mat. In addition, the output files are stored in FINALDIR and have the following names and content:
 
