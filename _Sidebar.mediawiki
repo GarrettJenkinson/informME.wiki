@@ -44,7 +44,7 @@
     </li>
     </ul>
     <li>
-      <strong><a class="wiki-page-link" href="https://github.com/GarrettJenkinson/informME/wiki/Testing Your Installation & Getting Familiar With `informME`">Testing/Debugging Your Install</a></strong>
+      <strong><a class="wiki-page-link" href="https://github.com/GarrettJenkinson/informME/wiki/Testing Your Installation">Testing/Debugging Your Install</a></strong>
     </li>
     <li>
       <strong><a class="wiki-page-link" href="/GarrettJenkinson/informME/wiki/Version-History">Version History</a></strong>
