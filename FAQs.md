@@ -12,7 +12,7 @@ One thing we suggest when data-depth is lower is that you try building "pooled" 
 
 At this time, informME is not recommended for RRBS data, since the underlying modeling assumptions have been tailored to WGBS data. The pipeline will indeed run on RRBS data, and will process the data correctly, since the bisulfite sequencing reads stored in a BAM file are interpreted the same way. But the coverage patterns of RRBS data are dramatically different from WGBS, so our modeling choices (especially our exclusion criteria where we decide which regions have sufficient data to build a model) may not be appropriate for your data. 
 
-We welcome community contributions to informME that tweak the software to be more tailored towards RRBS, and we also welcome feedback from users who ignore our suggestion and run RRBS through our pipeline anyway.
+We welcome community contributions to informME that add optional settings to tweak the software to be more tailored towards RRBS, and we also welcome feedback from users who ignore our suggestion and run RRBS through our pipeline anyway.
 
  
 > What memory settings should I use on the cluster? And how long will it take to run my samples through.
