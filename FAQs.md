@@ -35,3 +35,8 @@ for ind = 1:length(matFiles)
 end
 ```
 alternatively, if you don't want to trust a script to delete your files, replace "delete" with "display" to print the names of the files that are corrupted.
+
+
+>What preprocessing steps of our WGBS data do you recommend upstream of informME?
+
+See reference [1], "Online Methods: Quality control and alignment" for our suggested preprocessing steps when generating a sorted, indexed, deduplicated BAM file to input to informME.
