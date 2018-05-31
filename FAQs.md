@@ -14,10 +14,10 @@ At this time, informME is not recommended for RRBS data, since the underlying mo
 
 We welcome community contributions to informME that tweak the software to be more tailored towards RRBS, and we also welcome feedback from users who ignore our suggestion and run RRBS through our pipeline anyway.
 
+ 
+> What memory settings should I use on the cluster? And how long will it take to run my samples through.
 
-> What memory settings should I use on the cluster?
-
-This is cluster dependent as well as data dependent, and generally requires a little trial-and-error. As a guideline, we have included example [submission scripts](https://github.com/GarrettJenkinson/informME/tree/master/cluster) whose threading and memory choices have generally worked well for us in ~125bp paired-end reads at 15X to 20X coverage.
+This is cluster dependent as well as data dependent, and generally requires a little trial-and-error. As a guideline, we have included example [submission scripts](https://github.com/GarrettJenkinson/informME/tree/master/cluster) whose threading and memory choices have generally worked well for us in ~125bp paired-end reads at 15X to 20X coverage. With these submission scripts, it generally takes our computer cluster <24 hours to process a BAM file through all steps of the pipeline (assuming the reference genome has been previously analyzed, since this only needs to be done for your first sample and can take up to a day to process). 
 
 > The cluster killed my jobs partway through, what should I do?
 
