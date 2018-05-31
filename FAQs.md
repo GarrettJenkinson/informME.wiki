@@ -2,7 +2,7 @@
 
 In our experience, data that is ~125bp paired-end reads at 15X to 20X coverage results in high quality models across most regions of interest in the genome. 
 
-> My WGBS data quality is low compared to your recommendations (e.g., I have short single-ended reads). Should I use informME?
+> My WGBS data quality is low compared to your recommendations (e.g., I have short 50bp single-ended reads). Should I use informME?
 
 The power of informME versus standard marginal processing (e.g., where each CpG is treated as independent Bernoulli's) is that we actively consider the single-cell information that a WGBS read provides when it observes two-or-more CpG sites simultaneously on a single read. In your data, we will never observe simultaneously two CpG sites that are more than 50bp apart, so that advantage is reduced. But in this case, we would do no worse than marginal modeling, just we lose that extra edge. Where your data will shine is in CpG islands where the spacing between CpG sites is small. However, your read-depth might limit the number of islands informME chooses to model, because more CpG sites means that gaps in the data make estimation more difficult, and informME is cautious about what it chooses to model. We would rather you have gaps in modeling along the genome, but have full confidence in any regions that do have models.
 
