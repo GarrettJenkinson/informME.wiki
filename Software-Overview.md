@@ -16,4 +16,4 @@ and by using the following tools:
 
 * SAMtools - v0.1.19 (to parse BAM files)
 
-* gcc/g++ compiler - v4.4.7-4, v4.9.2, v6.3.0 (to compile MATLAB MEX code, version must be compatible with corresponding MATLAB release, see section B below)
+* gcc/g++ compiler - v4.4.7-4, v4.9.2, v6.3.0 (to compile MATLAB MEX code, version must be compatible with corresponding MATLAB release, see [Dependencies Section](https://github.com/GarrettJenkinson/informME/wiki/Dependencies))
