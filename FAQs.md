@@ -1,6 +1,6 @@
 > What quality of data is recommended for informME?
 
-In our experience, data that is ~125bp paired-end reads at 15X to 20X coverage results in high quality models across most regions of interest in the genome. 
+In our experience, WGBS data that is ~125bp paired-end reads at 15X to 20X coverage results in high quality models across most regions of interest in the genome. 
 
 > My WGBS data quality is low compared to your recommendations (e.g., I have short 50bp single-ended reads). Should I use informME?
 
