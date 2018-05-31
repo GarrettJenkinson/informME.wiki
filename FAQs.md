@@ -39,7 +39,7 @@ alternatively, if you don't want to trust a script to delete your files, replace
 
 >What preprocessing steps of our WGBS data do you recommend upstream of informME?
 
-See "Online Methods: Quality control and alignment" in Jenkinson, G., Pujadas, E., Goutsias, J., and Feinberg, A.P. (2017), Potential energy landscapes identify the information-theoretic nature of the epigenome, Nature Genetics, 49: 719-729, for the preprocessing steps we use when generating a sorted, indexed, deduplicated BAM file to input to informME.
+See "Online Methods: Quality control and alignment" in reference [1] below, for the preprocessing steps we use when generating a sorted, indexed, deduplicated BAM file to input to informME.
 
 >I don't have a MATLAB license. Can I use informME?
 
