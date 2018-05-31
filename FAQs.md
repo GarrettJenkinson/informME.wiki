@@ -40,3 +40,7 @@ alternatively, if you don't want to trust a script to delete your files, replace
 >What preprocessing steps of our WGBS data do you recommend upstream of informME?
 
 See "Online Methods: Quality control and alignment" in Jenkinson, G., Pujadas, E., Goutsias, J., and Feinberg, A.P. (2017), Potential energy landscapes identify the information-theoretic nature of the epigenome, Nature Genetics, 49: 719-729, for the preprocessing steps we use when generating a sorted, indexed, deduplicated BAM file to input to informME.
+
+>I don't have a MATLAB license. Can I use informME?
+
+Unfortunately, at this time the informME software depends on a matlab license. If you are at a university with a computing cluster in the United States, it is common for them to have a site license, so check with your cluster administrator. We are working on porting the software to the julia language, which would remove the requirement for a MATLAB license, but this work is not yet completed. Contact Garrett Jenkinson if you would like to contribute to this porting effort.
