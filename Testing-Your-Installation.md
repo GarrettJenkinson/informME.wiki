@@ -1,6 +1,6 @@
 `informME` is distributed with a comprehensive but small "toy model" intended for testing and debugging your local installation, and for familiarizing yourself with the tool. The reference genome consists of five chromosomes of length 10 kb each. The WGBS reads were simulated so that the resulting mean methylation level is known in advance and the cancer sample suffers from genome-wide hypo-methylation. Roughly, processing the entire toy example takes about 15 minutes. Once `informME` has been installed through `install.sh`, follow the steps described here to test our comprehensive toy example:
 
-0. If on a server, load MATLAB and SAMtools:
+0. If on a server that uses modules to load dependencies, load MATLAB and SAMtools:
 ```bash
 module load matlab
 module load samtools
