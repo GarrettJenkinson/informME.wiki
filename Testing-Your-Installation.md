@@ -25,37 +25,159 @@ total 76K
 
 ```
 
-2. Generate input matrices: check that files `toy_normal_pe_matrices.mat` and `toy_cancer_pe_matrices.mat` with 
-a size of approximately 70K have been created for each of the five chromosomes:
+2. Generate input matrices by running the following:
 ```bash
 cd informME/src/bash_src/parseBamFile/getMatrices/main
 ./main.sh
 ls -lthrR out/
 ```
+and check that files `toy_normal_pe_matrices.mat` and `toy_cancer_pe_matrices.mat` with 
+a size of approximately 70K have been created for each of the five chromosomes:
+```
+out/:
+total 20K
+drwxrwxr-x 2 usr usr 4.0K Jun  5 15:53 chr5
+drwxrwxr-x 2 usr usr 4.0K Jun  5 15:53 chr4
+drwxrwxr-x 2 usr usr 4.0K Jun  5 15:53 chr3
+drwxrwxr-x 2 usr usr 4.0K Jun  5 15:52 chr2
+drwxrwxr-x 2 usr usr 4.0K Jun  5 15:52 chr1
 
-3. Run informME: check that analysis files for the normal, cancer, and pooled model with a size of approximately 66K have been created for each of the five chromosomes:
+out/chr5:
+total 144K
+-rw-rw-r-- 1 usr usr 69K Jun  5 15:53 toy_cancer_pe_matrices.mat
+-rw-rw-r-- 1 usr usr 69K Jun  5 15:52 toy_normal_pe_matrices.mat
+
+out/chr4:
+total 136K
+-rw-rw-r-- 1 usr usr 67K Jun  5 15:53 toy_cancer_pe_matrices.mat
+-rw-rw-r-- 1 usr usr 67K Jun  5 15:52 toy_normal_pe_matrices.mat
+
+out/chr3:
+total 144K
+-rw-rw-r-- 1 usr usr 70K Jun  5 15:53 toy_cancer_pe_matrices.mat
+-rw-rw-r-- 1 usr usr 70K Jun  5 15:52 toy_normal_pe_matrices.mat
+
+out/chr2:
+total 144K
+-rw-rw-r-- 1 usr usr 70K Jun  5 15:52 toy_cancer_pe_matrices.mat
+-rw-rw-r-- 1 usr usr 69K Jun  5 15:52 toy_normal_pe_matrices.mat
+
+out/chr1:
+total 144K
+-rw-rw-r-- 1 usr usr 72K Jun  5 15:52 toy_cancer_pe_matrices.mat
+-rw-rw-r-- 1 usr usr 72K Jun  5 15:51 toy_normal_pe_matrices.mat
+```
+
+
+3. Run informME using the following: 
 ```bash
 cd informME/src/bash_src/informME_run/main
 ./main.sh
 ls -lthrR out/
 ```
+and check that analysis files for the normal, cancer, and pooled model with a size of approximately 66K have been created for each of the five chromosomes:
+```
+out/:
+total 20K
+drwxrwxr-x 2 usr usr 4.0K Jun  5 16:01 chr5
+drwxrwxr-x 2 usr usr 4.0K Jun  5 16:01 chr4
+drwxrwxr-x 2 usr usr 4.0K Jun  5 16:00 chr3
+drwxrwxr-x 2 usr usr 4.0K Jun  5 16:00 chr2
+drwxrwxr-x 2 usr usr 4.0K Jun  5 15:59 chr1
 
-4. Obtain bedGraph output for single analysis: check mean methylation level is approximately 0.8 for normal and 0.5 for cancer by looking at files `MML-toy_normal.bed` and `MML-toy_cancer.bed` respectively:
+out/chr5:
+total 204K
+-rw-rw-r-- 1 usr usr 68K Jun  5 16:01 toy_pooled_analysis.mat
+-rw-rw-r-- 1 usr usr 68K Jun  5 15:59 toy_cancer_analysis.mat
+-rw-rw-r-- 1 usr usr 68K Jun  5 15:56 toy_normal_analysis.mat
+
+out/chr4:
+total 204K
+-rw-rw-r-- 1 usr usr 68K Jun  5 16:01 toy_pooled_analysis.mat
+-rw-rw-r-- 1 usr usr 68K Jun  5 15:58 toy_cancer_analysis.mat
+-rw-rw-r-- 1 usr usr 68K Jun  5 15:56 toy_normal_analysis.mat
+
+out/chr3:
+total 204K
+-rw-rw-r-- 1 usr usr 68K Jun  5 16:00 toy_pooled_analysis.mat
+-rw-rw-r-- 1 usr usr 68K Jun  5 15:57 toy_cancer_analysis.mat
+-rw-rw-r-- 1 usr usr 68K Jun  5 15:55 toy_normal_analysis.mat
+
+out/chr2:
+total 204K
+-rw-rw-r-- 1 usr usr 68K Jun  5 16:00 toy_pooled_analysis.mat
+-rw-rw-r-- 1 usr usr 68K Jun  5 15:57 toy_cancer_analysis.mat
+-rw-rw-r-- 1 usr usr 68K Jun  5 15:55 toy_normal_analysis.mat
+
+out/chr1:
+total 216K
+-rw-rw-r-- 1 usr usr 69K Jun  5 15:59 toy_pooled_analysis.mat
+-rw-rw-r-- 1 usr usr 69K Jun  5 15:56 toy_cancer_analysis.mat
+-rw-rw-r-- 1 usr usr 69K Jun  5 15:54 toy_normal_analysis.mat
+```
+
+4. Obtain bedGraph output for single analysis and check mean methylation level is approximately 0.8 for normal and 0.5 for cancer by looking at files `MML-toy_normal.bed` and `MML-toy_cancer.bed` respectively:
 ```bash
 cd informME/src/bash_src/analysis/singleAnalysis/singleMethAnalysisToBed/main
 ./main.sh
-ls -lthr out/
 cat out/MML-toy_normal.bed | awk '{if(NR>1){total+=$4}}END{print total/NR}'
 cat out/MML-toy_cancer.bed | awk '{if(NR>1){total+=$4}}END{print total/NR}'
 ```
+also you should run `ls -lthr out/` to see the following files:
+```
+total 236K
+-rw-rw-r-- 1 usr usr  113 Jun  5 16:02 VAR-toy_normal.bed
+-rw-rw-r-- 1 usr usr 7.9K Jun  5 16:02 TURN-toy_normal.bed
+-rw-rw-r-- 1 usr usr 7.9K Jun  5 16:02 RDE-toy_normal.bed
+-rw-rw-r-- 1 usr usr 7.9K Jun  5 16:02 NME-toy_normal.bed
+-rw-rw-r-- 1 usr usr 7.9K Jun  5 16:02 MSI-toy_normal.bed
+-rw-rw-r-- 1 usr usr 7.9K Jun  5 16:02 MML-toy_normal.bed
+-rw-rw-r-- 1 usr usr 7.9K Jun  5 16:02 METH-toy_normal.bed
+-rw-rw-r-- 1 usr usr 7.9K Jun  5 16:02 ESI-toy_normal.bed
+-rw-rw-r-- 1 usr usr 7.9K Jun  5 16:02 ENTR-toy_normal.bed
+-rw-rw-r-- 1 usr usr 7.9K Jun  5 16:02 CAP-toy_normal.bed
+-rw-rw-r-- 1 usr usr 7.7K Jun  5 16:02 VAR-toy_cancer.bed
+-rw-rw-r-- 1 usr usr 8.1K Jun  5 16:02 TURN-toy_cancer.bed
+-rw-rw-r-- 1 usr usr 7.9K Jun  5 16:02 RDE-toy_cancer.bed
+-rw-rw-r-- 1 usr usr 7.9K Jun  5 16:02 NME-toy_cancer.bed
+-rw-rw-r-- 1 usr usr 7.9K Jun  5 16:02 MSI-toy_cancer.bed
+-rw-rw-r-- 1 usr usr 7.9K Jun  5 16:02 MML-toy_cancer.bed
+-rw-rw-r-- 1 usr usr 7.9K Jun  5 16:02 METH-toy_cancer.bed
+-rw-rw-r-- 1 usr usr 7.9K Jun  5 16:02 ESI-toy_cancer.bed
+-rw-rw-r-- 1 usr usr 7.9K Jun  5 16:02 ENTR-toy_cancer.bed
+-rw-rw-r-- 1 usr usr 7.9K Jun  5 16:02 CAP-toy_cancer.bed
+-rw-rw-r-- 1 usr usr  161 Jun  5 16:02 VAR-toy_pooled.bed
+-rw-rw-r-- 1 usr usr 7.9K Jun  5 16:02 TURN-toy_pooled.bed
+-rw-rw-r-- 1 usr usr 7.9K Jun  5 16:02 RDE-toy_pooled.bed
+-rw-rw-r-- 1 usr usr 7.9K Jun  5 16:02 NME-toy_pooled.bed
+-rw-rw-r-- 1 usr usr 7.9K Jun  5 16:02 MSI-toy_pooled.bed
+-rw-rw-r-- 1 usr usr 7.9K Jun  5 16:02 MML-toy_pooled.bed
+-rw-rw-r-- 1 usr usr 7.9K Jun  5 16:02 METH-toy_pooled.bed
+-rw-rw-r-- 1 usr usr 7.9K Jun  5 16:02 ESI-toy_pooled.bed
+-rw-rw-r-- 1 usr usr 7.9K Jun  5 16:02 ENTR-toy_pooled.bed
+-rw-rw-r-- 1 usr usr 7.9K Jun  5 16:02 CAP-toy_pooled.bed
+```
 
-5. Obtain bedGraph output for differential analysis: check mean JSD is approximately 0.68 by looking at file 
+5. Obtain bedGraph output for differential analysis and check mean JSD is approximately 0.68 by looking at file 
 `JSD-toy_normal-VS-toy_cancer.bed`:
 ```bash
 cd informME/src/bash_src/analysis/diffAnalysis/diffMethAnalysisToBed/main
 ./main.sh
-ls -lthr out/
 cat out/JSD-toy_normal-VS-toy_cancer.bed | awk '{if(NR>1){total+=$4}}END{print total/NR}'
 ```
+also you should run `ls -lthr out/` to see the following files:
+```
+total 80K
+-rw-rw-r-- 1 usr usr 8.0K Jun  5 16:05 JSD-toy_normal-VS-toy_cancer.bed
+-rw-rw-r-- 1 usr usr 7.9K Jun  5 16:05 dRDE-toy_normal-VS-toy_cancer.bed
+-rw-rw-r-- 1 usr usr 8.3K Jun  5 16:05 dNME-toy_normal-VS-toy_cancer.bed
+-rw-rw-r-- 1 usr usr 8.0K Jun  5 16:05 DMU-toy_normal-VS-toy_cancer.bed
+-rw-rw-r-- 1 usr usr 7.9K Jun  5 16:05 dMSI-toy_normal-VS-toy_cancer.bed
+-rw-rw-r-- 1 usr usr 8.0K Jun  5 16:05 dMML-toy_normal-VS-toy_cancer.bed
+-rw-rw-r-- 1 usr usr 8.3K Jun  5 16:05 DEU-toy_normal-VS-toy_cancer.bed
+-rw-rw-r-- 1 usr usr 7.9K Jun  5 16:05 dESI-toy_normal-VS-toy_cancer.bed
+-rw-rw-r-- 1 usr usr 8.0K Jun  5 16:05 dCAP-toy_normal-VS-toy_cancer.bed
+```
+
 
 This concludes the toy model included as part of the repository.
