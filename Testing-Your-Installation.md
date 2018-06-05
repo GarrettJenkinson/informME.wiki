@@ -73,7 +73,7 @@ total 144K
 cd informME/src/bash_src/informME_run/main
 ./main.sh
 ```
-and then run `ls -lthrR out/` to check that analysis files for the normal, cancer, and pooled model with a size of approximately 66K have been created for each of the five chromosomes:
+and then run `ls -lthrR out/` to check that analysis files for the normal, cancer, and pooled model with a size of approximately 68K have been created for each of the five chromosomes:
 ```
 out/:
 total 20K
@@ -121,7 +121,7 @@ cd informME/src/bash_src/analysis/singleAnalysis/singleMethAnalysisToBed/main
 cat out/MML-toy_normal.bed | awk '{if(NR>1){total+=$4}}END{print total/NR}'
 cat out/MML-toy_cancer.bed | awk '{if(NR>1){total+=$4}}END{print total/NR}'
 ```
-also you should run `ls -lthr out/` to see the following files:
+also you should run `ls -lthr out/` to see the following files of similiar file sizes:
 ```
 total 236K
 -rw-rw-r-- 1 usr usr  113 Jun  5 16:02 VAR-toy_normal.bed
@@ -163,7 +163,7 @@ cd informME/src/bash_src/analysis/diffAnalysis/diffMethAnalysisToBed/main
 ./main.sh
 cat out/JSD-toy_normal-VS-toy_cancer.bed | awk '{if(NR>1){total+=$4}}END{print total/NR}'
 ```
-also you should run `ls -lthr out/` to see the following files:
+also you should run `ls -lthr out/` to see the following files with similiar file sizes:
 ```
 total 80K
 -rw-rw-r-- 1 usr usr 8.0K Jun  5 16:05 JSD-toy_normal-VS-toy_cancer.bed
