@@ -6,7 +6,7 @@ module load matlab
 module load samtools
 ```
 
-1. Reference Genome: check that a file `CpGlocationChrX.mat` with a size of approximately 3.2K has been created for each chromosome:
+1. Reference Genome: check that a file `CpGlocationChrX.mat` with a size of approximately 3.2K has been created for each of the five chromosomes:
 ```bash
 cd informME/src/bash_src/parseBamFile/fastaToCpg/main
 ./main.sh
@@ -14,14 +14,14 @@ ls -lthr
 ```
 
 2. Generate input matrices: check that files `toy_normal_pe_matrices.mat` and `toy_cancer_pe_matrices.mat` with 
-a size of approximately 70K have been created for each chromosome:
+a size of approximately 70K have been created for each of the five chromosomes:
 ```bash
 cd informME/src/bash_src/parseBamFile/getMatrices/main
 ./main.sh
 ls -lthrR out/
 ```
 
-3. Run informME: check that analysis files for the normal, cancer, and pooled model with a size of approximately 66K have been created for each chromosome:
+3. Run informME: check that analysis files for the normal, cancer, and pooled model with a size of approximately 66K have been created for each of the five chromosomes:
 ```bash
 cd informME/src/bash_src/informME_run/main
 ./main.sh
