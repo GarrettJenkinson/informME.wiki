@@ -10,9 +10,8 @@ module load samtools
 ```bash
 cd informME/src/bash_src/parseBamFile/fastaToCpg/main
 ./main.sh
-ls -lthr
 ```
-and check that a file `CpGlocationChrX.mat` with a size of approximately 3.2K has been created for each of the five chromosomes:
+and then run `ls -lthr` to check that a file `CpGlocationChrX.mat` with a size of approximately 3.2K has been created for each of the five chromosomes:
 ```
 total 76K
 -rw-rw-r-- 1 usr usr  49K Apr 20 17:23 toy_genome.fa
@@ -29,9 +28,9 @@ total 76K
 ```bash
 cd informME/src/bash_src/parseBamFile/getMatrices/main
 ./main.sh
-ls -lthrR out/
 ```
-and check that files `toy_normal_pe_matrices.mat` and `toy_cancer_pe_matrices.mat` with 
+and then run `ls -lthrR out/` to check that files `toy_normal_pe_matrices.mat` 
+and `toy_cancer_pe_matrices.mat` with 
 a size of approximately 70K have been created for each of the five chromosomes:
 ```
 out/:
@@ -73,9 +72,8 @@ total 144K
 ```bash
 cd informME/src/bash_src/informME_run/main
 ./main.sh
-ls -lthrR out/
 ```
-and check that analysis files for the normal, cancer, and pooled model with a size of approximately 66K have been created for each of the five chromosomes:
+and then run `ls -lthrR out/` to check that analysis files for the normal, cancer, and pooled model with a size of approximately 66K have been created for each of the five chromosomes:
 ```
 out/:
 total 20K
