@@ -1,4 +1,4 @@
-`informME` is distributed with a comprehensive but small "toy model" intended for testing and debugging your local installation, and for familiarizing yourself with the tool. The reference genome consists of five chromosomes of length 10 kb each. The WGBS reads were simulated so that the resulting mean methylation level is known in advance and the cancer sample suffers from genome-wide hypo-methylation. Roughly, processing the entire toy example takes about 30 minutes. Once `informME` has been installed through `install.sh`, follow the steps described here to test our comprehensive toy example:
+`informME` is distributed with a comprehensive but small "toy model" intended for testing and debugging your local installation, and for familiarizing yourself with the tool. The reference genome consists of five chromosomes of length 10 kb each. The WGBS reads were simulated so that the resulting mean methylation level is known in advance and the cancer sample suffers from genome-wide hypo-methylation. Roughly, processing the entire toy example takes about 15 minutes. Once `informME` has been installed through `install.sh`, follow the steps described here to test our comprehensive toy example:
 
 0. If on a server, load MATLAB and SAMtools:
 ```bash
@@ -6,11 +6,23 @@ module load matlab
 module load samtools
 ```
 
-1. Reference Genome: check that a file `CpGlocationChrX.mat` with a size of approximately 3.2K has been created for each of the five chromosomes:
+1. Reference Genome. Run the following:
 ```bash
 cd informME/src/bash_src/parseBamFile/fastaToCpg/main
 ./main.sh
 ls -lthr
+```
+and check that a file `CpGlocationChrX.mat` with a size of approximately 3.2K has been created for each of the five chromosomes:
+```
+total 76K
+-rw-rw-r-- 1 usr usr  49K Apr 20 17:23 toy_genome.fa
+-rwxrwxr-x 1 usr usr 1.1K Jun  5 15:43 main.sh
+-rw-rw-r-- 1 usr usr 3.2K Jun  5 15:50 CpGlocationChr1.mat
+-rw-rw-r-- 1 usr usr 3.2K Jun  5 15:50 CpGlocationChr2.mat
+-rw-rw-r-- 1 usr usr 3.1K Jun  5 15:50 CpGlocationChr3.mat
+-rw-rw-r-- 1 usr usr 3.1K Jun  5 15:50 CpGlocationChr4.mat
+-rw-rw-r-- 1 usr usr 3.1K Jun  5 15:50 CpGlocationChr5.mat
+
 ```
 
 2. Generate input matrices: check that files `toy_normal_pe_matrices.mat` and `toy_cancer_pe_matrices.mat` with 
