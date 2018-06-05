@@ -1,4 +1,4 @@
-InformME attempts to follow the rules of [semantic versioning](https://semver.org/). Briefly, the zero in v0.X.Y indicates that the software is not ready for production use, since we are academics developing the software part-time. A version of the software v0.X.Z should be backward-compatible with any version v0.X.Y for Y<Z, but this backward-compatability does not hold across major point releases such as v0.3.0 and v0.2.0. 
+InformME attempts to follow the rules of [semantic versioning](https://semver.org/). Briefly, the zero in v0.X.Y indicates that the software is not ready for production use, since we are academics developing the software part-time. A version of the software v0.X.Z should be backward-compatible with any version v0.X.Y for Y<Z, but this backward-compatability does not hold across major point releases such as the move to v0.3.0 from v0.2.0. 
 
 current (master) - Improved checking of user inputs to catch errors early. Tabulate output bedGraph files. Documentation improvements.
 
