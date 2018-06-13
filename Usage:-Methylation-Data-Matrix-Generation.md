@@ -1,6 +1,6 @@
 Command:
 
-`getMatrices.sh [OPTIONS]  -- BAM_FILE CHR_NUM`
+`getMatrices.sh [OPTIONS]  BAM_FILE CHR_NUM`
 
 This step takes the BAM file BAM_FILE as input and generates the methylation data matrix for chromosome number CHR_NUM. By default, the file BAM_FILE and its associated index file (with extension .bai) is expected to be in BAMDIR, and the output file produced by this step is stored in a subdirectory in INTERDIR named after the chromosome number CHR_NUM. The output file preserves the prefix from the file BAM_FILE and the suffix '_matrices.mat' is appended to it (e.g. if BAM_FILE is normal_sample.bam and CHR_NUM is 10, then the output file is saved as INTERDIR/chr10/normal_sample_matrices.mat). The file produced contains the following information for each genomic region, which is subsequently used for model estimation:
 
@@ -26,7 +26,7 @@ Description:
     o CpG locations broken down by region
 
 Usage:
-    getMatrices.sh  [OPTIONS]  -- BAM_FILE CHR_NUM
+    getMatrices.sh  [OPTIONS]  BAM_FILE CHR_NUM
 
 Mandatory arguments:
     o BAM_FILE: BAM file for which the methylation data matrix will be generated
@@ -47,11 +47,11 @@ Options:
 
 Examples:
     * Usage keeping default options (e.g., no trimming or multithreading):
-        getMatrices.sh -- sample_1.bam 1
+        getMatrices.sh  sample_1.bam 1
     * Trimming 10 bases on each read and using 5 threads:
-    	getMatrices.sh -q 5 -t 10 -- sample_1.bam 1
+    	getMatrices.sh -q 5 -t 10  sample_1.bam 1
     * Trimming different bases on each read, using 5 threads, and 'chrX' naming convention:
-    	getMatrices.sh -q 5 -t '[15,20]' -c 1 -- sample_1.bam 1
+    	getMatrices.sh -q 5 -t '[15,20]' -c 1  sample_1.bam 1
 
 Output:
     MATLAB .mat file with suffix *_matrices.mat
