@@ -9,9 +9,9 @@ Then, acquire the source code either by [downloading the zip file](https://githu
 
 Be sure to also configure your system to use the appropriate proxy settings, e.g. by setting the `https_proxy` and `http_proxy` variables.)
 
-By default, you will be cloning the latest development "master" version of informME. However, you can get a specific version (e.g., v0.3.1) by changing to the informME directory and running
+By default, you will be cloning the latest development "master" version of informME. However, you can get a specific version (e.g., v0.3.2) by changing to the informME directory and running
 
-    git checkout v0.3.1
+    git checkout v0.3.2
 
 Once you have the source code for the appropriate version, run 
 
