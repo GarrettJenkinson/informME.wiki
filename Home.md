@@ -4,7 +4,7 @@
 
 ## An information-theoretic pipeline for methylation analysis of WGBS data
 
-### LATEST RELEASE: v0.3.1
+### LATEST RELEASE: v0.3.2
 -----------------------------------------------------------------
 
 The main readme file and the bash help files for all executables in /bin are the primary
