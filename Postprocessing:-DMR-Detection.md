@@ -1,11 +1,12 @@
 The user can use a provided utility to perform DMR detection using the Jensen-Shannon distance (JSD) based on the method described in [2]. This utility must be run within an R session.
 
-usage (when replicate reference data is available): 
+Usage in `R` (when replicate reference data is available): 
 ```R
     setwd("/path/to/informME/src/R_src/")
     source("jsDMR.R") 
     runReplicateDMR(refVrefFiles,testVrefFiles,inFolder,outFolder)
 ```
+
 where 
 
 * `refVrefFiles` is a vector of BIGWIG file names that contain the JSD values of all pairwise reference comparisons 
@@ -16,7 +17,7 @@ where
 
 * `outFolder` is the directory used to write the results
 
-usage (when no replicate reference data is available) 
+Usage in `R` (when no replicate reference data is available) 
 
 ```R
     setwd("/path/to/informME/src/R_src/")
