@@ -1,6 +1,6 @@
 The user can use a provided utility to perform DMR detection using the Jensen-Shannon distance (JSD) based on the method described in [2]. This utility must be run within an R session.
 
-Usage in `R` (when replicate reference data is available): 
+Usage in R (when replicate reference data is available): 
 ```R
     setwd("/path/to/informME/src/R_src/")
     source("jsDMR.R") 
@@ -17,7 +17,7 @@ where
 
 * `outFolder` is the directory used to write the results
 
-Usage in `R` (when no replicate reference data is available) 
+Usage in R (when no replicate reference data is available) 
 
 ```R
     setwd("/path/to/informME/src/R_src/")
