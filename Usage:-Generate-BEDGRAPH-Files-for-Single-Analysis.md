@@ -1,6 +1,6 @@
 Command:
 
-`singleMethAnalysisToBed.sh [OPTIONS] -- PHENO`
+`singleMethAnalysisToBed.sh  [OPTIONS]  PHENO`
 
 This function makes BED files from the methylation analysis results obtained after running informME_run.sh for a given phenotype PHENO. By default, the input file (analysis file) is expected to be located in INTERDIR/chr#/PHENO_analysis.mat. In addition, the output files are stored in FINALDIR and have the following names and content:
 
@@ -14,13 +14,15 @@ This function makes BED files from the methylation analysis results obtained aft
 
 * ENTR-PHENO.bed: entropy-based classification
 
-* ESI-PHENO.bed (if ESIflag = 1): entropic sensitivity indices
+* ESI-PHENO.bed (if --ESI flag passed): entropic sensitivity indices
 
-* TURN-PHENO.bed (if MCflag = 1): turnover ratios
+* MSI-PHENO.bed (if --MSI flag passed): methylation sensitivity indices
 
-* CAP-PHENO.bed (if MCflag = 1): channel capacities
+* TURN-PHENO.bed (if --MC flag passed): turnover ratios
 
-* RDE-PHENO.bed (if MCflag = 1): relative dissipated energies
+* CAP-PHENO.bed (if --MC flag passed): channel capacities
+
+* RDE-PHENO.bed (if --MC flag passed): relative dissipated energies
 
 NOTE: Here is the full help file for `singleMethAnalysisToBed.sh`:
 
@@ -32,7 +34,7 @@ Description:
     in FINALDIR. 
 
 Usage:
-    singleMethAnalysisToBed.sh [OPTIONS] -- PHENO
+    singleMethAnalysisToBed.sh [OPTIONS] PHENO
 
 Mandatory argument:
     o PHENO: prefix of the methylation analysis file (name of phenotype)
@@ -45,13 +47,16 @@ Options:
     -t|--threshold      threshold used in methylation-based classification (default: 0.4)
     --min_chr           minimum chromosome to be included in BED file (default: 1)
     --max_chr           maximum chromosome to be included in BED file (default: 22)
-    --MC                computation of information theoretic quantities (default: 0)
-    --ESI               computation of entropic sensivity index (ESI) (default: 0)
+    --MC                do computation of information theoretic quantities
+    --ESI               do computation of entropic sensivity index (ESI) 
+    --MSI               do computation of methylation sensivity index (MSI)
     -l|--MATLICENSE     path to MATLAB's license
 
 Example:
-    * Generating the BED files that include chr1 through chr22 for phenotype normal:
-    	singleMethAnalysisToBed.sh --min_chr 1 --max_chr 22 -- normal
+    * Generating the BED files that include chr1 through chr10 for phenotype normal:
+    	singleMethAnalysisToBed.sh --min_chr 1 --max_chr 10 normal
+    * Generating the BED files including MC, ESI, and MSI quantities for phenotype normal:
+    	singleMethAnalysisToBed.sh --MC --ESI --MSI normal
 
 Output:
     BED files
