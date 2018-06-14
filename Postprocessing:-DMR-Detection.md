@@ -35,7 +35,7 @@ where
 
 NOTE 1: For this utilities, the following tools must be installed in R: rtracklayer, logitnorm, mixtools, annotatr, and Homo.sapiens
 
-NOTE 2: More information about these utilities can be found in `informME/src/R\_src/postprocess/README.txt`, with a relevant excerpt reproduced below:
+NOTE 2: More information about these utilities can be found in `informME/src/R_src/postprocess/README.txt`, with a relevant excerpt reproduced below:
 
 ```txt
 
