@@ -47,7 +47,7 @@ In this case, the function generates the file gRankRRD-JSD-tName-VS-rName.xlsx.
 
 NOTE 1: For this utility, the following tools must be installed in R: GenomicFeatures, GenomicRanges, Homo.sapiens, rtracklayer, TxDb.Hsapiens.UCSC.hg19.knownGene, XLConnect
 
-NOTE 2: More information about this utility can be found in `informME/src/R\_src/postprocess/README.txt`, with a relevant excerpt reproduced below for convenience:
+NOTE 2: More information about this utility can be found in `informME/src/R_src/postprocess/README.txt`, with a relevant excerpt reproduced below for convenience:
 
 ```txt
 
