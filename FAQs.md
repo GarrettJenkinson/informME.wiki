@@ -21,7 +21,7 @@ This is cluster dependent as well as data dependent, and generally requires a li
 
 > The cluster killed my jobs partway through, what should I do?
 
-Frequent cluster users will find this is not uncommon due to a variety of reasons (nodes going down, other jobs encroaching on your resources, time/memory requests being set too low, etc.). The first step is to simply resubmit the job that was killed. InformME is designed to not redo previously completed computations, and is generally "smart" enough to only do the work required to finish your job. On very rare occasions, your job will have died in the middle of writing a file to disk, resulting in corrupted ".mat" files. Therefore it may be wise to use a matlab script such as the following (replacing '/path/to/mat/files' to the scratch or intermediate directory that you have written the informME ".mat" files to) to detect and delete corrupted mat files:
+Frequent cluster users will find this is not uncommon due to a variety of reasons (nodes going down, other jobs encroaching on your resources, time/memory requests being set too low, etc.). The first step is to simply resubmit the job that was killed. InformME is designed to not redo previously completed computations, and is generally "smart" enough to only do the work required to finish your job. On very rare occasions, your job will have died in the middle of writing a file to disk, resulting in corrupted ".mat" files. Therefore it may be wise to use a matlab script such as the following (replacing '/path/to/mat/files/' to the scratch or intermediate directory that you have written the informME ".mat" files to) to detect and delete corrupted mat files:
 
 ```matlab
 myFolder = '/path/to/mat/files/'
