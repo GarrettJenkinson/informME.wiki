@@ -1,51 +1,46 @@
-The user can use a provided utility to rank all Human genes in the Bioconductor library TxDb.Hsapiens.UCSC.hg19.knownGene using the Jensen-Shannon distance (JSD) based on the method described in [2]. This utility must be run within an R session.
+The user can use a provided utility to rank all Human genes in the Bioconductor library TxDb.Hsapiens.UCSC.hg19.knownGene using the average mutual information based on the method described in [2]. This utility must be run within an R session.
 
-Usage in R (when replicate reference data is available):
+usage (when replicate reference data is available):
 
-```R
-    setwd("path/to/informME/src/R_src/")
-    source("jsGrank.R")
+    source("/path/to/informME/src/R_src/jsGrank.R")
     rankGenes(refVrefFiles,testVrefFiles,inFolder,outFolder,tName,rName)
-```
 
 where 
 
-* `refVrefFiles` is a vector of BIGWIG files that contain the JSD values of a test/reference comparison
+* refVrefFiles is a vector of BIGWIG files that contain the JSD values of a test/reference comparison
 
-* `testVrefFiles` is a vector of BIGWIG files that contain the JSD values of available test/reference comparisons
+* testVrefFiles is a vector of BIGWIG files that contain the JSD values of available test/reference comparisons
 
-* `inFolder` is the directory that contains the JSD files
+* inFolder is the directory that contains the JSD files
 
-* `outFolder` is the directory used to write the result in an .xlsx file
+* outFolder is the directory used to write the result in an .xlsx file
 
-* `tName` is a string providing a name for the test phenotype
+* tName is a string providing a name for the test phenotype
 
-* `rName` is a string providing a name for the reference phenotype
+* rName is a string providing a name for the reference phenotype
 
-In this case, the function generates the file `gRank-JSD-tName-VS-rName.xlsx`.
+In this case, the function generates the file gRank-JSD-tName-VS-rName.tsv.
 
-Usage in R (when no replicate reference data is available):  
+usage (when no replicate reference data is available and rankings will be done by average promoter JSD):  
 
-```R
     setwd("path/to/informME/src/R_src/")
     source("jsGrank.R")
     rankGenes(c(),testVrefFiles,inFolder,outFolder,tName,rName)
-```
 
 where 
 
-* `testVrefFiles` is a vector of BIGWIG files that contain the JSD values of available test/reference comparisons
+* testVrefFiles is a vector of BIGWIG files that contain the JSD values of available test/reference comparisons
 
-* `inFolder` is the directory that contains the JSD files
+* inFolder is the directory that contains the JSD files
 outFolder is the directory used to write the result in an .xlsx file
 
-* `tName` is a string providing a name for the test phenotype
+* tName is a string providing a name for the test phenotype
 
-* `rName` is a string providing a name for the reference phenotype
+* rName is a string providing a name for the reference phenotype
 
-In this case, the function generates the file gRankRRD-JSD-tName-VS-rName.xlsx.
+In this case, the function generates the file gRankProms-JSD-tName-VS-rName.tsv.
 
-NOTE 1: For this utility, the following tools must be installed in R: GenomicFeatures, GenomicRanges, Homo.sapiens, rtracklayer, TxDb.Hsapiens.UCSC.hg19.knownGene, XLConnect
+NOTE 1: For this utility, the following tools must be installed in R: GenomicFeatures, GenomicRanges, rtracklayer, TxDb.Hsapiens.UCSC.hg19.knownGene, gamlss, Homo.sapiens
 
 NOTE 2: More information about this utility can be found in `informME/src/R_src/postprocess/README.txt`, with a relevant excerpt reproduced below for convenience:
 
