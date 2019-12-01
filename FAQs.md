@@ -43,4 +43,4 @@ See "Online Methods: Quality control and alignment" in reference [1] below, for 
 
 >I don't have a MATLAB license. Can I use informME?
 
-Unfortunately, at this time the informME software depends on a matlab license. If you are at a university with a computing cluster, it is common for them to have a site license, so check with your cluster administrator. We are working on porting the software to the Julia language, which would remove the requirement for a MATLAB license, but this work is not yet completed. Contact Garrett Jenkinson if you would like to contribute to this porting effort.
+Unfortunately, at this time the informME software depends on a matlab license. If you are at a university with a computing cluster, it is common for them to have a site license, so check with your cluster administrator. We are working on porting the software to the Julia language, which would remove the requirement for a MATLAB license. This code is available here [https://github.com/GarrettJenkinson/InformMe.jl](https://github.com/GarrettJenkinson/InformMe.jl) but it is still considered experimental/unsupported at this time.
